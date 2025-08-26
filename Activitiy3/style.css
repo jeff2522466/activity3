@@ -1,0 +1,103 @@
+/* First, let's get a nice font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+    --bg-color: #f0f4f8;
+    --main-blue: #007bff;
+    --dark-text: #333;
+    --box-bg: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    background-color: var(--bg-color);
+    color: var(--dark-text);
+    padding: 40px; 
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+#task-container, #search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input[type="text"], select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px; 
+    width: 50%;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: var(--main-blue);
+    color: white;
+    border: none;
+    border-radius: 8px; 
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#clear-button {
+    background-color: #6c757d;
+}
+
+.board {
+    display: flex; 
+    justify-content: center;
+    gap: 20px;
+}
+
+.column {
+    background: var(--box-bg);
+    padding: 20px;
+    border-radius: 10px; 
+    width: 32%;
+    box-shadow: 0 2px 5px var(--shadow); 
+}
+
+.column h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+
+.task {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px; 
+    cursor: grab;
+    border-left: 5px solid gray; 
+    box-shadow: 0 1px 3px var(--shadow); 
+}
+
+.task.dragging {
+    opacity: 0.5;
+}
+
+
+.low { border-left-color: #007bff; }
+.medium { border-left-color: #ffc107; }
+.high { border-left-color: #dc3545; }
